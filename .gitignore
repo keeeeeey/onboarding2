@@ -1,0 +1,10 @@
+# 각 프로젝트의 빌드 산출물과 IDE 설정
+.gradle/
+build/
+out/
+.idea/
+*.iml
+.DS_Store
+
+# 과제와 관계없는 폴더
+onboarding-skeleton/
